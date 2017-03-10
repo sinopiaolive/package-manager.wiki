@@ -1,6 +1,6 @@
 * [ ] dummy constraint solver
-* [ ] manifest parser
 * [ ] write lock files
+* [ ] normalise to caret ranges etc where possible when serialising VersionConstraint
 
 ## Ideas for Later
 
